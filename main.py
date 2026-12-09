@@ -3,6 +3,7 @@
 
 Writes exactly one line of text to /output/entry.txt (or
 $MAKEFUN_OUTPUT_DIR/entry.txt). Deterministic, no network, stdlib only.
+The line is fixed at write time: nothing is read, randomised or fetched.
 """
 
 import os
